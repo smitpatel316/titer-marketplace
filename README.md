@@ -6,7 +6,8 @@ The public plugin index for [Titer](https://github.com/smitpatel316/Titer) — t
 
 - **Plugins are free only.** No paid plugins, no marketplace cut, no license allowlist. A listing records its license verbatim; it is never judged.
 - **Review is automated gates + flagging.** Listings pass automated checks (manifest validation, safety scorecard) and can be flagged; there is no manual pay-to-list gate.
-- **One index file.** `index.json` (format version 1) lists every plugin: id, name, current version, author, license, download URL + SHA-256, README, version history. Unknown keys are ignored by the app for forward compatibility.
+- **Verified publisher is identity metadata, granted by maintainers.** A listing may carry `publisherVerified: true` only when maintainers have confirmed the publisher's identity and control of the release source; contributors cannot award it to themselves. The badge never affects safety-gate verdicts, scorecard points, consent, or flagging — a flagged verified listing still shows its flagged status and reason.
+- **One index file.** `index.json` (format version 1) lists every plugin: id, name, current version, author, license, download URL + SHA-256, README, version history, and the maintainer-set verified-publisher flag. Unknown keys are ignored by the app for forward compatibility.
 
 ## Layout
 
